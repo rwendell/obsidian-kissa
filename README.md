@@ -6,6 +6,11 @@ setting.
 
 ![Kissa for Obsidian](screenshots/screenshot.png)
 
+| Latte | Macchiato |
+| --- | --- |
+| ![Latte preview](screenshots/latte-preview.png) | ![Macchiato lists and code](screenshots/macchiato-code.png) |
+| ![Latte table and blockquote](screenshots/latte-table.png) | ![Macchiato table and blockquote](screenshots/macchiato-table.png) |
+
 ## Installation
 
 Copy `manifest.json` and `theme.css` into `<vault>/.obsidian/themes/Kissa/`,
